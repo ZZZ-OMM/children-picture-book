@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>少儿绘本 - 亡羊补牢</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+    padding: 20px; 
+    min-height: 100vh; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+}
+.story-wrapper { 
+    max-width: 800px; 
+    margin: 0 auto; 
+    background: white; 
+    border-radius: 24px; 
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3); 
+    overflow: hidden; 
+    animation: fadeIn 0.8s ease-in;
+}
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(20px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
+.story-header { 
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); 
+    color: white; 
+    padding: 40px 30px; 
+    text-align: center; 
+}
+.story-header h1 { 
+    font-size: 42px; 
+    margin-bottom: 10px; 
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2); 
+    letter-spacing: 4px;
+}
+.story-header p { 
+    font-size: 16px; 
+    opacity: 0.9; 
+    margin-top: 10px;
+}
+.story-content { 
+    padding: 40px; 
+    background: #fefefe; 
+}
+.story-image { 
+    text-align: center; 
+    margin: 30px 0; 
+}
+.story-image img { 
+    max-width: 100%; 
+    height: auto; 
+    border-radius: 16px; 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15); 
+}
+.story-image p { 
+    margin-top: 12px; 
+    font-size: 14px; 
+    color: #7f8c8d; 
+    font-style: italic; 
+}
+.story-text { 
+    margin: 25px 0; 
+    padding: 20px 25px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    border-left: 4px solid #f39c12;
+}
+.story-text p { 
+    line-height: 1.8; 
+    color: #34495e; 
+    font-size: 17px; 
+    text-indent: 2em;
+}
+.story-moral { 
+    margin: 30px 0;
+    padding: 25px;
+    background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+    border-radius: 16px;
+    text-align: center;
+    border: 2px dashed #f39c12;
+}
+.story-moral h3 { 
+    color: #e67e22; 
+    font-size: 22px; 
+    margin-bottom: 10px;
+}
+.story-moral p { 
+    color: #d35400; 
+    font-size: 18px; 
+    font-weight: bold;
+}
+.story-footer { 
+    background: #f8f9fa; 
+    padding: 25px; 
+    text-align: center; 
+    color: #6c757d; 
+    font-size: 14px; 
+    border-top: 1px solid #e9ecef; 
+}
+.page-number { 
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    background: #f39c12;
+    color: white;
+    border-radius: 50%;
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 16px;
+}
+@media (max-width: 768px) { 
+    .story-content { padding: 20px; } 
+    .story-header h1 { font-size: 28px; } 
+    .story-text p { font-size: 15px; }
+    .story-header { padding: 30px 20px; }
+}
+</style>
+</head>
+<body>
+<div class="story-wrapper">
+    <div class="story-header">
+        <h1>亡羊补牢</h1>
+        <p>快乐阅读，快乐成长</p>
+    </div>
+    
+    <div class="story-content">
+        <div class="story-image">
+            <img src="https://images.unsplash.com/photo-1484557985045-edf25e08da73?w=800&q=80" alt="亡羊补牢插图" onerror="this.src='https://via.placeholder.com/800x500?text=亡羊补牢绘本插图'">
+            <p>绘本插图</p>
+        </div>
+        
+        <div class="story-text">
+            <p><span class="page-number">1</span>从前，有个牧民叫王大伯，他住在山脚下，养了一群可爱的小羊。每天清晨，王大伯都会赶着羊群去山坡上吃草，看着它们蹦蹦跳跳的样子，心里特别高兴。</p>
+        </div>
+        
+        <div class="story-text">
+            <p><span class="page-number">2</span>一天早上，王大伯像往常一样去羊圈，却发现少了一只小羊！他急忙四处寻找，最后在羊圈边发现了一个大洞。原来，昨晚一只大灰狼偷偷钻进来，叼走了一只小羊。</p>
+        </div>
+        
+        <div class="story-text">
+            <p><span class="page-number">3</span>王大伯伤心地坐在地上，邻居张大爷路过看见了，劝他说："快把洞补上吧，不然狼还会来的！"王大伯却摆摆手说："羊都丢了，补洞有什么用呢？"</p>
+        </div>
+        
+        <div class="story-text">
+            <p><span class="page-number">4</span>第二天一早，王大伯又来到羊圈，惊恐地发现又少了一只羊！大灰狼再次从那个破洞钻了进来。王大伯后悔极了，眼泪都快流出来了。</p>
+        </div>
+        
+        <div class="story-text">
+            <p><span class="page-number">5</span>这次，王大伯不再犹豫，他搬来木板和钉子，把羊圈的破洞牢牢补好。他还在羊圈周围加高了围栏，确保万无一失。</p>
+        </div>
+        
+        <div class="story-text">
+            <p><span class="page-number">6</span>从那以后，王大伯的羊圈再也没有丢过羊。他明白了：出了问题及时补救，还不算晚。这就是"亡羊补牢"的故事——出了问题以后想办法补救，可以防止继续受损失。</p>
+        </div>
+        
+        <div class="story-moral">
+            <h3>成语寓意</h3>
+            <p>"亡羊补牢"—— 出了问题以后想办法补救，可以防止继续受损失。</p>
+        </div>
+    </div>
+    
+    <div class="story-footer">
+        <p>祝小朋友阅读愉快</p>
+    </div>
+</div>
+</body>
+</html>
